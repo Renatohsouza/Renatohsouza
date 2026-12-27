@@ -56,7 +56,7 @@ Tenho estudado e desenvolvido projetos utilizando Python, Django, SQL, HTML e CS
 
 <div align="center">
 
-<sub>Renato Souza · Técnico de Informática · Análise e Desenvolvimento de Sistemas</sub>
+<sub>Desenvolvedor Back-end Python | Django | SQL | Análise e Desenvolvimento de Sistemas</sub>
 
 </div>
 
