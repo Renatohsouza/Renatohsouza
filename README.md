@@ -6,17 +6,17 @@ GitHub: Renatohsouza
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0D1117,100:CD1C18&height=190&section=header&text=Renato%20Souza&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=T%C3%A9cnico%20de%20Inform%C3%A1tica%20%7C%20ADS%20%7C%20Programa%C3%A7%C3%A3o&descAlignY=56&descSize=16&animation=fadeIn" alt="Banner Renato Souza" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0D1117,100:CD1C18&height=190&section=header&text=Renato%20Souza&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedor%20Back-end%20Python%20%7C%20Django%20%7C%20SQL%20%7C%20An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas&descAlignY=56&descSize=14&animation=fadeIn" alt="Banner Renato Souza" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=CD1C18&center=true&vCenter=true&width=720&lines=T%C3%A9cnico+de+Inform%C3%A1tica;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Python+%7C+Django+%7C+SQL+%7C+HTML+%7C+CSS" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=CD1C18&center=true&vCenter=true&width=720&lines=Python+%7C+Django+%7C+SQL+%7C+HTML+%7C+CSS" alt="Typing Animation" />
 
 </div>
 
 ## Sobre mim
 
-Atualmente sou Técnico de Informática e estudante de Análise e Desenvolvimento de Sistemas, com foco no desenvolvimento de aplicações e no aprimoramento contínuo dos meus conhecimentos em programação.
+Desenvolvedor Back-end com foco em **Python**, **Django** e **SQL**, formado em Análise e Desenvolvimento de Sistemas e atuante em TI. Estou sempre buscando evoluir em desenvolvimento web, banco de dados, arquitetura de código e boas práticas de Engenharia de Software.
 
-Tenho estudado e desenvolvido projetos utilizando Python, Django, SQL, HTML e CSS, buscando evoluir principalmente em desenvolvimento web, banco de dados, organização de código e boas práticas de Engenharia de Software.
+Atualmente, estou me aprofundando em **Google Cloud** (pela própria Google) e estudando **Inteligência Artificial** e **agentes autônomos de IA**. No momento, dedico meu tempo a desenvolver meu portfólio e criar sistemas práticos para consolidar e aprimorar esses conhecimentos.
 
 ## Tecnologias:
 
